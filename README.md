@@ -1,5 +1,4 @@
 
-
 Hi, I'm Bharath Athithiya 👋
 
 Python Developer | Aspiring Data Analyst
