@@ -1,13 +1,4 @@
-<div align="center">
 
-  <img src="https://avatars.githubusercontent.com/u/PUT_YOUR_GITHUB_ID?v=4"
-       width="180"
-       alt="Bharath Profile Photo">
-
-  <h2>Bharath Athithiya</h2>
-  <p>Python Developer | Aspiring Data Analyst</p>
-
-<img src="https://github.com/bharathathithiya0608.png" width="180" alt="Bharath Profile Photo">
 Hi, I'm Bharath Athithiya 👋
 
 Python Developer | Aspiring Data Analyst
