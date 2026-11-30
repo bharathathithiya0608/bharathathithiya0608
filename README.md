@@ -9,7 +9,7 @@
   </a>
   <a href="mailto:bharathathithiya31@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
+  </a>----
 
 👨‍💻 About Me
 
@@ -17,13 +17,13 @@ I'm Bharath Athithiya, an Engineering student passionate about programming, data
 
 I enjoy learning new technologies, solving problems, and building practical projects. I'm continuously improving my technical knowledge and exploring ways to apply programming and data-driven solutions to real-world problems.
 
-- 🎓 Pursuing B.E. in Electronics and Communication Engineering.
-- 🐍 Interested in Python Development.
-- 📊 Exploring Data Analytics and Data Science.
-- 🗄️ Interested in Database Management and SQL.
-- 🤖 Learning Machine Learning fundamentals.
-- 🚀 Building practical projects to improve my technical skills.
-- 🌱 Always learning and exploring new technologies.
+ 🎓 Pursuing B.E. in Electronics and Communication Engineering.
+ 🐍 Interested in Python Development.
+ 📊 Exploring Data Analytics and Data Science.
+ 🗄️ Interested in Database Management and SQL.
+ 🤖 Learning Machine Learning fundamentals.
+ 🚀 Building practical projects to improve my technical skills.
+ 🌱 Always learning and exploring new technologies.
 
 ---
 
