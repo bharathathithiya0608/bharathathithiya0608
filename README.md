@@ -1,6 +1,13 @@
-Hi, I'm Bharath Athithiya 👋
+<p align="center">
+  <img src="https://github.com/bharathathithiya0608.png"
+       width="150"
+       alt="Bharath Profile Photo">
 
-Python Developer | Aspiring Data Analyst
+<h1 align="center">Hi, I'm Bharath 👋</h1>
+
+<h3 align="center">
+  Python Developer | Aspiring Data Analyst
+Hi, I'm Bharath Athithiya 👋
 
 🎓 B.E. Electronics and Communication Engineering Student
 
