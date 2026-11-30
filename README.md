@@ -29,7 +29,7 @@ I enjoy learning new technologies, solving problems, and building practical proj
 - 🚀 Building practical projects to improve my technical skills.
 - 🌱 Always learning and exploring new technologies.
 
----
+
 
 🚀 Technical Skills
 
@@ -89,11 +89,10 @@ Database
 
 🎓 Education
 
-Details| Information
-Degree| Bachelor of Engineering (B.E.)
-Department| Electronics and Communication Engineering (ECE)
-College| M. Kumarasamy College of Engineering
-Graduation Year| 2028
+ Bachelor of Engineering (B.E.)
+ Electronics and Communication Engineering (ECE)
+ M. Kumarasamy College of Engineering
+ 2028
 
 ---
 
