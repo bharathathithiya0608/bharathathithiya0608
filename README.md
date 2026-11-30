@@ -1,16 +1,4 @@
-<div align="center">
 
-  <img
-    src="https://github.com/bharathathithiya0608.png"
-    width="170"
-    height="170"
-    style="border-radius: 50%; border: 5px solid #38BDF8; padding: 5px;"
-    alt="Professional Developer Profile"
- 
-
-  <h2>Bharath Athithiya</h2>
-  <p><strong>Python Developer | Aspiring Data Analyst</strong></p>
-  <p>Building solutions through Python, Data Analytics and Technology.</p>
 
 Hi, I'm Bharath Athithiya 👋
 
