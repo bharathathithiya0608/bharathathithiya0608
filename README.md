@@ -1,16 +1,158 @@
-## Hi there 👋
+Hi, I'm Bharath Athithiya 👋
 
-<!--
-**bharathathithiya0608/bharathathithiya0608** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Python Developer | Aspiring Data Analyst
 
-Here are some ideas to get you started:
+🎓 B.E. Electronics and Communication Engineering Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Interested in Python, Data Science and Data Analytics.
+
+👨‍💻 About Me
+
+I'm Bharath Athithiya, an Engineering student passionate about programming, data analysis, and emerging technologies.
+
+I enjoy learning new technologies, solving problems, and building practical projects. I'm continuously improving my technical knowledge and exploring ways to apply programming and data-driven solutions to real-world problems.
+
+ 🎓 Pursuing B.E. in Electronics and Communication Engineering.
+🐍 Interested in Python Development.
+ 📊 Exploring Data Analytics and Data Science.
+ 🗄️ Interested in Database Management and SQL.
+ 🤖 Learning Machine Learning fundamentals.
+🚀 Building practical projects to improve my technical skills.
+🌱 Always learning and exploring new technologies.
+
+
+🚀 Technical Skills
+
+Programming Languages
+
+Python
+ SQL
+
+Python Libraries
+
+ Pandas
+ NumPy
+ Matplotlib
+ Seaborn
+
+Data Analytics
+
+ Data Cleaning
+ Data Manipulation
+ Data Visualization
+ Exploratory Data Analysis (EDA)
+
+Web Development
+
+ Streamlit
+
+Database
+
+ SQLite
+ MySQL (Learning)
+
+
+📚 Currently Learning
+
+ Advanced Python Programming
+ SQL and MySQL
+ Machine Learning
+ Data Science Fundamentals
+ Database Management Systems
+ Statistics for Data Analytics
+ Data Structures and Algorithms
+
+
+
+🛠️ Tools & Technologies
+
+ Git
+ GitHub
+ Visual Studio Code (VS Code)
+ Jupyter Notebook
+ Anaconda
+ Streamlit
+ SQLite
+
+🎓 Education
+
+ Degree: Bachelor of Engineering (B.E.)
+ Department: Electronics and Communication Engineering (ECE)
+ College: M. Kumarasamy College of Engineering
+ Graduation Year: 2028
+
+📌 My Projects
+
+1. SplitMate – Smart Expense Sharing System
+
+Technologies: Python | Streamlit | SQLite | Pandas
+
+A web-based expense-sharing application designed to simplify group expense management.
+
+Key Features:
+
+ Add and manage group members.
+ Record shared expenses.
+ Track individual contributions.
+ Calculate expense balances.
+ Store information using an SQLite database.
+ Interactive dashboard for expense management.
+
+Project Goal: To develop a practical application using Python programming, database management, and web application development.
+
+2. Python Programming Practice
+
+Technologies: Python | Jupyter Notebook
+
+ Python fundamentals.
+ Variables and data types.
+ Conditional statements and loops.
+ Functions and data structures.
+ Programming exercises and problem-solving.
+
+3. Data Analytics Projects
+
+Technologies: Python | Pandas | NumPy | Matplotlib
+
+ Data cleaning and preprocessing.
+ Exploratory Data Analysis.
+ Data manipulation.
+ Statistical analysis fundamentals.
+ Data visualization.
+
+🚀 More projects coming soon!
+
+🎯 Career Goals
+
+My goal is to become a skilled technology professional by continuously learning, building real-world projects, and improving my technical and analytical abilities.
+
+Areas of Interest:
+
+ Python Development
+ Data Analytics
+ Data Science
+ Machine Learning
+ Database Management
+ Software Development
+
+
+💡 Core Strengths
+
+ Problem Solving
+ Logical Thinking
+ Analytical Thinking
+ Continuous Learning
+ Team Collaboration
+ Adaptability
+ Time Management
+
+📫 Connect With Me
+
+ GitHub: https://bharathathithiya0608
+ LinkedIn: https://www.linkedin.com/in/bharathathithiya-saravanan-0ba059378
+ Email: bharathathithiya31@gmail.com
+
+
+⭐ Thanks for visiting my GitHub profile!
+
+"Learn. Build. Analyze. Innovate. Repeat." 🚀
