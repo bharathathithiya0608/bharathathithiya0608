@@ -1,19 +1,15 @@
-<div align="center">
-
-  <img src="https://github.com/bharathathithiya0608.png"
-       width="160"
-       alt="Bharath Athithiya Profile Photo">
-
-  <h1>Hi, I'm Bharath Athithiya 👋
-
-  <h3>Python Developer | Aspiring Data Analyst
-
-  <p>
-    🎓 B.E. Electronics and Communication Engineering Student<br>
-    💻 Interested in Python, Data Science and Data Analytics.
-
-
-
+<div align="center">  <img src="https://github.com/bharathathithiya0608.png" width="160" alt="Bharath Athithiya Profile Photo" />  <h1>Hi, I'm Bharath Athithiya 👋</h1>  <h3>Python Developer | Aspiring Data Analyst</h3>  <p>
+    🎓 B.E. Electronics and Communication Engineering Student<br/>
+    💻 Interested in Python, Data Science and Data Analytics
+  </p>  <a href="https://github.com/bharathathithiya0608">
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+  </a>
+  <a href="https://www.linkedin.com/in/bharathathithiya-saravanan-0ba059378">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:bharathathithiya31@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a></div>---
 
 👨‍💻 About Me
 
@@ -29,7 +25,7 @@ I enjoy learning new technologies, solving problems, and building practical proj
 - 🚀 Building practical projects to improve my technical skills.
 - 🌱 Always learning and exploring new technologies.
 
-
+---
 
 🚀 Technical Skills
 
@@ -89,10 +85,11 @@ Database
 
 🎓 Education
 
- Bachelor of Engineering (B.E.)
- Electronics and Communication Engineering (ECE)
- M. Kumarasamy College of Engineering
- 2028
+Category| Details
+Degree| Bachelor of Engineering (B.E.)
+Department| Electronics and Communication Engineering (ECE)
+College| M. Kumarasamy College of Engineering
+Graduation Year| 2028
 
 ---
 
@@ -116,8 +113,6 @@ Key Features
 Project Goal: To develop a practical application using Python programming, database management, and web application development.
 
 Status: Under Development 🚧
-
-
 
 2. Data Analytics Projects
 
@@ -146,17 +141,7 @@ Areas of Interest
 - Database Management
 - Software Development
 
----
 
-💡 Core Strengths
-
-- Problem Solving
-- Logical Thinking
-- Analytical Thinking
-- Continuous Learning
-- Team Collaboration
-- Adaptability
-- Time Management
 
 ---
 
