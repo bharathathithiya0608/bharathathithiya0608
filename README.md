@@ -1,11 +1,18 @@
+<div align="center">
 
-Hi, I'm Bharath Athithiya 👋
+  <img src="https://github.com/bharathathithiya0608.png"
+       width="160"
+       alt="Bharath Athithiya Profile Photo">
 
-Python Developer | Aspiring Data Analyst
+  <h1>Hi, I'm Bharath Athithiya 👋
 
-🎓 B.E. Electronics and Communication Engineering Student
+  <h3>Python Developer | Aspiring Data Analyst
 
-💻 Interested in Python, Data Science and Data Analytics.
+  <p>
+    🎓 B.E. Electronics and Communication Engineering Student<br>
+    💻 Interested in Python, Data Science and Data Analytics.
+
+
 
 
 👨‍💻 About Me
@@ -21,6 +28,8 @@ I enjoy learning new technologies, solving problems, and building practical proj
 - 🤖 Learning Machine Learning fundamentals.
 - 🚀 Building practical projects to improve my technical skills.
 - 🌱 Always learning and exploring new technologies.
+
+---
 
 🚀 Technical Skills
 
@@ -52,6 +61,8 @@ Database
 - SQLite
 - MySQL (Learning)
 
+---
+
 📚 Currently Learning
 
 - Advanced Python Programming
@@ -62,6 +73,7 @@ Database
 - Statistics for Data Analytics
 - Data Structures and Algorithms
 
+---
 
 🛠️ Tools & Technologies
 
@@ -73,24 +85,27 @@ Database
 - Streamlit
 - SQLite
 
+---
 
 🎓 Education
 
-- Degree: Bachelor of Engineering (B.E.)
-- Department: Electronics and Communication Engineering (ECE)
-- College: M. Kumarasamy College of Engineering
-- Graduation Year: 2028
+Details| Information
+Degree| Bachelor of Engineering (B.E.)
+Department| Electronics and Communication Engineering (ECE)
+College| M. Kumarasamy College of Engineering
+Graduation Year| 2028
 
+---
 
 📌 My Projects
 
 1. SplitMate – Smart Expense Sharing System
 
-Technologies: Python | Streamlit | SQLite | Pandas
+Technologies: Python · Streamlit · SQLite · Pandas
 
 A web-based expense-sharing application designed to simplify group expense management.
 
-Key Features:
+Key Features
 
 - Add and manage group members.
 - Record shared expenses.
@@ -101,19 +116,13 @@ Key Features:
 
 Project Goal: To develop a practical application using Python programming, database management, and web application development.
 
-2. Python Programming Practice
+Status: Under Development 🚧
 
-Technologies: Python | Jupyter Notebook
 
-- Python fundamentals.
-- Variables and data types.
-- Conditional statements and loops.
-- Functions and data structures.
-- Programming exercises and problem-solving.
 
-3. Data Analytics Projects
+2. Data Analytics Projects
 
-Technologies: Python | Pandas | NumPy | Matplotlib
+Technologies: Python · Pandas · NumPy · Matplotlib
 
 - Data cleaning and preprocessing.
 - Exploratory Data Analysis.
@@ -123,12 +132,13 @@ Technologies: Python | Pandas | NumPy | Matplotlib
 
 🚀 More projects coming soon!
 
+---
 
 🎯 Career Goals
 
 My goal is to become a skilled technology professional by continuously learning, building real-world projects, and improving my technical and analytical abilities.
 
-Areas of Interest:
+Areas of Interest
 
 - Python Development
 - Data Analytics
@@ -137,6 +147,7 @@ Areas of Interest:
 - Database Management
 - Software Development
 
+---
 
 💡 Core Strengths
 
@@ -148,17 +159,17 @@ Areas of Interest:
 - Adaptability
 - Time Management
 
+---
 
 📫 Connect With Me
 
-- GitHub: https://github.com/bharathathithiya0608
-- LinkedIn: https://www.linkedin.com/in/bharathathithiya-saravanan-0ba059378
+- GitHub:https://github.com/bharathathithiya0608
+- LinkedIn:https://www.linkedin.com/in/bharathathithiya-saravanan-0ba059378
 - Email: bharathathithiya31@gmail.com
 
+---
 
-
-⭐ Thanks for visiting my GitHub profile!
+<div align="center">⭐ Thanks for visiting my GitHub profile!
 
 "Learn. Build. Analyze. Innovate. Repeat." 🚀
-
 
