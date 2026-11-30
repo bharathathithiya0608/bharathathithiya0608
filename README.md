@@ -1,165 +1,140 @@
-<p align="center">
-  <img src="https://github.com/bharathathithiya0608.png"
-       width="150"
-       alt="Bharath Profile Photo">
+<!-- Animated Header Banner --><div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:075985,100:6D28D9&height=180&section=header&text=BHARATH%20ATHITHIYA&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Python%20Developer%20%7C%20Aspiring%20Data%20Analyst&descAlignY=60&descSize=17"/><img src="https://github.com/bharathathithiya0608.png" width="150" style="border-radius:50%;" alt="Bharath Profile Photo"/>Hi, I'm Bharath Athithiya 👋
 
-<h1 align="center">Hi, I'm Bharath 👋</h1>
+💻 Python Developer | 📊 Aspiring Data Analyst
 
-<h3 align="center">
-  Python Developer | Aspiring Data Analyst
-Hi, I'm Bharath Athithiya 👋
+Engineering Student | Data Science Enthusiast
 
-🎓 B.E. Electronics and Communication Engineering Student
+""GitHub" (https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)" (https://github.com/bharathathithiya0608)
+""LinkedIn" (https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)" (https://www.linkedin.com/in/bharathathithiya-saravanan-0ba059378)
+""Email" (https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)" (mailto:bharathathithiya31@gmail.com)
 
-💻 Interested in Python, Data Science and Data Analytics.
+</div>---
 
 👨‍💻 About Me
 
-I'm Bharath Athithiya, an Engineering student passionate about programming, data analysis, and emerging technologies.
+Hello! I'm Bharath Athithiya, an Engineering student passionate about programming, data analysis, and emerging technologies.
 
-I enjoy learning new technologies, solving problems, and building practical projects. I'm continuously improving my technical knowledge and exploring ways to apply programming and data-driven solutions to real-world problems.
+- 🎓 Pursuing B.E. Electronics and Communication Engineering.
+- 🐍 Interested in Python Development.
+- 📊 Exploring Data Analytics and Data Science.
+- 🗄️ Learning Database Management and SQL.
+- 🤖 Exploring Machine Learning.
+- 🚀 Interested in building real-world applications.
+- 🌱 Always learning and improving my technical skills.
 
- 🎓 Pursuing B.E. in Electronics and Communication Engineering.
-🐍 Interested in Python Development.
- 📊 Exploring Data Analytics and Data Science.
- 🗄️ Interested in Database Management and SQL.
- 🤖 Learning Machine Learning fundamentals.
-🚀 Building practical projects to improve my technical skills.
-🌱 Always learning and exploring new technologies.
+---
 
+🛠️ Technical Skills
 
-🚀 Technical Skills
+💻 Programming Languages
 
-Programming Languages
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+</p>📚 Python Libraries
 
-Python
- SQL
+<p>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white"/>
+</p>⚙️ Tools & Technologies
 
-Python Libraries
+<p>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+</p>---
 
- Pandas
- NumPy
- Matplotlib
- Seaborn
+📖 Currently Learning
 
-Data Analytics
+Technology| Learning Focus
+Python| Programming and Problem Solving
+SQL & MySQL| Database Management
+Pandas & NumPy| Data Manipulation
+Machine Learning| ML Fundamentals
+Statistics| Data Analytics
+Matplotlib| Data Visualization
 
- Data Cleaning
- Data Manipulation
- Data Visualization
- Exploratory Data Analysis (EDA)
+---
 
-Web Development
+🚀 Featured Projects
 
- Streamlit
+🧾 SplitMate – Smart Expense Sharing System
 
-Database
+Python | Streamlit | SQLite | Pandas
 
- SQLite
- MySQL (Learning)
+A web-based application designed to simplify group expense management.
 
+Key Features
 
-📚 Currently Learning
+- Add and manage group members.
+- Record shared expenses.
+- Track individual contributions.
+- Calculate expense balances.
+- Store data using SQLite.
+- Interactive dashboard.
 
- Advanced Python Programming
- SQL and MySQL
- Machine Learning
- Data Science Fundamentals
- Database Management Systems
- Statistics for Data Analytics
- Data Structures and Algorithms
+<kbd>Python</kbd> <kbd>Streamlit</kbd> <kbd>SQLite</kbd> <kbd>Pandas</kbd>
 
+Status: Under Development 🚧
 
+---
 
-🛠️ Tools & Technologies
+🐍 Python Programming Practice
 
- Git
- GitHub
- Visual Studio Code (VS Code)
- Jupyter Notebook
- Anaconda
- Streamlit
- SQLite
+Building programming knowledge through Python fundamentals, functions, data structures, and problem-solving exercises.
+
+<kbd>Python</kbd> <kbd>Jupyter Notebook</kbd>
+
+---
+
+📊 Data Analytics Learning
+
+Exploring data cleaning, data manipulation, exploratory data analysis, and visualization.
+
+<kbd>Python</kbd> <kbd>Pandas</kbd> <kbd>NumPy</kbd> <kbd>Matplotlib</kbd>
+
+---
 
 🎓 Education
 
- Degree: Bachelor of Engineering (B.E.)
- Department: Electronics and Communication Engineering (ECE)
- College: M. Kumarasamy College of Engineering
- Graduation Year: 2028
+- Degree: B.E.
+- Department: Electronics and Communication Engineering
+- College: M. Kumarasamy College of Engineering
+- Graduation Year: 2028
 
-📌 My Projects
+---
 
-1. SplitMate – Smart Expense Sharing System
+📊 GitHub Statistics
 
-Technologies: Python | Streamlit | SQLite | Pandas
-
-A web-based expense-sharing application designed to simplify group expense management.
-
-Key Features:
-
- Add and manage group members.
- Record shared expenses.
- Track individual contributions.
- Calculate expense balances.
- Store information using an SQLite database.
- Interactive dashboard for expense management.
-
-Project Goal: To develop a practical application using Python programming, database management, and web application development.
-
-2. Python Programming Practice
-
-Technologies: Python | Jupyter Notebook
-
- Python fundamentals.
- Variables and data types.
- Conditional statements and loops.
- Functions and data structures.
- Programming exercises and problem-solving.
-
-3. Data Analytics Projects
-
-Technologies: Python | Pandas | NumPy | Matplotlib
-
- Data cleaning and preprocessing.
- Exploratory Data Analysis.
- Data manipulation.
- Statistical analysis fundamentals.
- Data visualization.
-
-🚀 More projects coming soon!
-
-🎯 Career Goals
-
-My goal is to become a skilled technology professional by continuously learning, building real-world projects, and improving my technical and analytical abilities.
-
-Areas of Interest:
-
- Python Development
- Data Analytics
- Data Science
- Machine Learning
- Database Management
- Software Development
-
+<div align="center"><img width="48%" src="https://github-readme-stats.vercel.app/api?username=bharathathithiya0608&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics"/><img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bharathathithiya0608&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/><img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=bharathathithiya0608&theme=tokyonight&hide_border=true" alt="GitHub Streak"/></div>---
 
 💡 Core Strengths
 
- Problem Solving
- Logical Thinking
- Analytical Thinking
- Continuous Learning
- Team Collaboration
- Adaptability
- Time Management
+- Problem Solving
+- Logical Thinking
+- Analytical Thinking
+- Team Collaboration
+- Continuous Learning
+- Adaptability
 
-📫 Connect With Me
+---
 
- GitHub: https://bharathathithiya0608
- LinkedIn: https://www.linkedin.com/in/bharathathithiya-saravanan-0ba059378
- Email: bharathathithiya31@gmail.com
+🤝 Connect With Me
 
+<div align="center"><a href="https://github.com/bharathathithiya0608">
+<img src="https://img.shields.io/badge/GitHub-Visit%20Profile-181717?style=for-the-badge&logo=github"/>
+</a><a href="https://www.linkedin.com/in/bharathathithiya-saravanan-0ba059378">
+<img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a><a href="mailto:bharathathithiya31@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a></div>---
 
-⭐ Thanks for visiting my GitHub profile!
+<div align="center">⭐ Thanks for visiting my GitHub profile!
 
 "Learn. Build. Analyze. Innovate. Repeat." 🚀
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:075985,100:6D28D9&height=100&section=footer"/></div>
