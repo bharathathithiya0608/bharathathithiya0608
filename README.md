@@ -1,14 +1,29 @@
-<!-- Animated Header Banner --><div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:075985,100:6D28D9&height=180&section=header&text=BHARATH%20ATHITHIYA&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Python%20Developer%20%7C%20Aspiring%20Data%20Analyst&descAlignY=60&descSize=17"/><img src="https://github.com/bharathathithiya0608.png" width="150" style="border-radius:50%;" alt="Bharath Profile Photo"/>Hi, I'm Bharath Athithiya 👋
+<div align="center">
+
+<img src="https://github.com/bharathathithiya0608.png" width="150" alt="Bharath">
+
+<h1>Hi, I'm Bharath Athithiya 👋
+
+<h3>💻 Python Developer | 📊 Aspiring Data Analyst
+
+<p>Engineering Student | Data Science Enthusiast
+
 
 💻 Python Developer | 📊 Aspiring Data Analyst
 
 Engineering Student | Data Science Enthusiast
 
-""GitHub" (https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)" (https://github.com/bharathathithiya0608)
-""LinkedIn" (https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)" (https://www.linkedin.com/in/bharathathithiya-saravanan-0ba059378)
-""Email" (https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)" (mailto:bharathathithiya31@gmail.com)
+<div align="center">
 
-</div>---
+<a href="https://github.com/bharathathithiya0608">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+
+<a href="https://www.linkedin.com/in/bharathathithiya-saravanan-0ba059378">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+
+<a href="mailto:bharathathithiya31@gmail.com">
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+
 
 👨‍💻 About Me
 
