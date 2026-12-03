@@ -1,23 +1,17 @@
-<div align="center"><img src="https://github.com/bharathathithiya0608.png" width="160" style="border-radius:50%;" alt="Bharath Athithiya Profile Photo" />👋 Hi, I'm Bharath Athithiya
+<div align="center">  <img src="https://github.com/bharathathithiya0608.png" width="160" alt="Bharath Athithiya Profile Photo" />  <h1>Hi, I'm Bharath Athithiya 👋</h1>  <h3>Python Developer | Aspiring Data Analyst</h3>  <p>
+    🎓 B.E. Electronics and Communication Engineering Student<br/>
+    💻 Interested in Python, Data Science and Data Analytics
+  </p>  <a href="https://github.com/bharathathithiya0608">
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+  </a>
+  <a href="https://www.linkedin.com/in/bharathathithiya-saravanan-0ba059378">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:bharathathithiya31@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>---
 
-💻 Python Developer | Aspiring Data Analyst
-
-Building • Learning • Analyzing • Innovating
-
-🎓 B.E. Electronics and Communication Engineering Student
-💻 Interested in Python, Data Science and Data Analytics
-
-<a href="https://github.com/bharathathithiya0608">
-  <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" />
-</a>
-<a href="https://www.linkedin.com/in/bharathathithiya-saravanan-0ba059378">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
-</a>
-<a href="mailto:bharathathithiya31@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a></div>---
-
-👨‍💻 ABOUT ME
+👨‍💻 About Me
 
 I'm Bharath Athithiya, an Engineering student passionate about programming, data analysis, and emerging technologies.
 
@@ -31,44 +25,56 @@ I enjoy learning new technologies, solving problems, and building practical proj
 - 🚀 Building practical projects to improve my technical skills.
 - 🌱 Always learning and exploring new technologies.
 
+
 ---
 
-🚀 TECHNICAL SKILLS
+🚀 Technical Skills
 
-💻 Programming Languages
+Programming Languages
 
-<img src="https://skillicons.dev/icons?i=python,mysql" />🐍 Python Libraries
+- Python
+- SQL
 
-<img src="https://skillicons.dev/icons?i=python" />"Pandas" · "NumPy" · "Matplotlib" · "Seaborn"
+Python Libraries
 
-📊 Data Analytics
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+
+Data Analytics
 
 - Data Cleaning
 - Data Manipulation
 - Data Visualization
 - Exploratory Data Analysis (EDA)
 
-🌐 Web Development
+Web Development
 
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />🗄️ Database
+- Streamlit
 
-<img src="https://skillicons.dev/icons?i=sqlite,mysql" />---
+Database
 
-📚 CURRENTLY LEARNING
-
-Learning Area| Focus
-🐍 Python| Advanced Python Programming
-🗄️ SQL| SQL and MySQL
-🤖 Machine Learning| ML Fundamentals
-📊 Data Science| Data Science Fundamentals
-🧮 Statistics| Statistics for Data Analytics
-💡 Computer Science| DBMS and Data Structures & Algorithms
+- SQLite
+- MySQL (Learning)
 
 ---
 
-🛠️ TOOLS & TECHNOLOGIES
+📚 Currently Learning
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,anaconda,sqlite,mysql,python" />- Git
+- Advanced Python Programming
+- SQL and MySQL
+- Machine Learning
+- Data Science Fundamentals
+- Database Management Systems
+- Statistics for Data Analytics
+- Data Structures and Algorithms
+
+---
+
+🛠️ Tools & Technologies
+
+- Git
 - GitHub
 - Visual Studio Code (VS Code)
 - Jupyter Notebook
@@ -78,21 +84,21 @@ Learning Area| Focus
 
 ---
 
-🎓 EDUCATION
+🎓 Education
 
-Details| Information
-Degree| Bachelor of Engineering (B.E.)
-Department| Electronics and Communication Engineering (ECE)
-College| M. Kumarasamy College of Engineering
-Graduation Year| 2028
+
+- Degree-Bachelor of Engineering (B.E.)
+- Department-Electronics and Communication Engineering (ECE)
+- College-M.Kumarasamy College of Engineering
+- Graduation Year-2028
 
 ---
 
-📌 MY PROJECTS
+📌 My Projects
 
-01. 💰 SplitMate – Smart Expense Sharing System
+1. SplitMate – Smart Expense Sharing System
 
-Technologies: "Python" · "Streamlit" · "SQLite" · "Pandas"
+Technologies: Python · Streamlit · SQLite · Pandas
 
 A web-based expense-sharing application designed to simplify group expense management.
 
@@ -107,13 +113,11 @@ Key Features
 
 Project Goal: To develop a practical application using Python programming, database management, and web application development.
 
-Status: 🚧 Under Development
+Status: Under Development 🚧
 
----
+2. Data Analytics Projects
 
-02. 📊 Data Analytics Projects
-
-Technologies: "Python" · "Pandas" · "NumPy" · "Matplotlib"
+Technologies: Python · Pandas · NumPy · Matplotlib
 
 - Data cleaning and preprocessing.
 - Exploratory Data Analysis.
@@ -125,26 +129,31 @@ Technologies: "Python" · "Pandas" · "NumPy" · "Matplotlib"
 
 ---
 
-🎯 CAREER GOALS
+🎯 Career Goals
 
 My goal is to become a skilled technology professional by continuously learning, building real-world projects, and improving my technical and analytical abilities.
 
 Areas of Interest
 
-"Python Development" · "Data Analytics" · "Data Science" · "Machine Learning" · "Database Management" · "Software Development"
+- Python Development
+- Data Analytics
+- Data Science
+- Machine Learning
+- Database Management
+- Software Development
+
+
 
 ---
 
-📫 CONNECT WITH ME
+📫 Connect With Me
 
-<div align="center"><a href="https://github.com/bharathathithiya0608">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" />
-</a><a href="https://www.linkedin.com/in/bharathathithiya-saravanan-0ba059378">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin" />
-</a><a href="mailto:bharathathithiya31@gmail.com">
-  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>⭐ Thanks for visiting my GitHub profile!
+- GitHub:https://github.com/bharathathithiya0608
+- LinkedIn:https://www.linkedin.com/in/bharathathithiya-saravanan-0ba059378
+- Email: bharathathithiya31@gmail.com
 
-""Learn. Build. Analyze. Innovate. Repeat."" 🚀
+---
 
-</div>
+<div align="center">⭐ Thanks for visiting my GitHub profile!
+
+"Learn. Build. Analyze. Innovate. Repeat." 🚀
