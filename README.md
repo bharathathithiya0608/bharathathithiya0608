@@ -1,159 +1,210 @@
-<div align="center">  <img src="https://github.com/bharathathithiya0608.png" width="160" alt="Bharath Athithiya Profile Photo" />  <h1>Hi, I'm Bharath Athithiya 👋</h1>  <h3>Python Developer | Aspiring Data Analyst</h3>  <p>
-    🎓 B.E. Electronics and Communication Engineering Student<br/>
-    💻 Interested in Python, Data Science and Data Analytics
-  </p>  <a href="https://github.com/bharathathithiya0608">
-    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" alt="GitHub"/>
-  </a>
-  <a href="https://www.linkedin.com/in/bharathathithiya-saravanan-0ba059378">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:bharathathithiya31@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>---
+<div align="center">
 
-👨‍💻 About Me
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:6C2BD9,100:00E5FF&height=220&section=header&text=BHARATH%20ATHITHIYA&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=PYTHON%20DEVELOPER%20%7C%20ASPIRING%20DATA%20ANALYST&descSize=15&descAlignY=58&animation=fadeIn" width="100%"/>
 
-I'm Bharath Athithiya, an Engineering student passionate about programming, data analysis, and emerging technologies.
+<img src="https://github.com/bharathathithiya0608.png" width="155" alt="Bharath Athithiya"/>
 
-I enjoy learning new technologies, solving problems, and building practical projects. I'm continuously improving my technical knowledge and exploring ways to apply programming and data-driven solutions to real-world problems.
+⚡ BHARATH ATHITHIYA ⚡
+PYTHON DEVELOPER | ASPIRING DATA ANALYST
 
-- 🎓 Pursuing B.E. in Electronics and Communication Engineering.
-- 🐍 Interested in Python Development.
-- 📊 Exploring Data Analytics and Data Science.
-- 🗄️ Interested in Database Management and SQL.
-- 🤖 Learning Machine Learning fundamentals.
-- 🚀 Building practical projects to improve my technical skills.
-- 🌱 Always learning and exploring new technologies.
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=600&lines=Python+Developer+%F0%9F%90%8D;Aspiring+Data+Analyst+%F0%9F%93%8A;Exploring+Data+Science+%F0%9F%A4%96;Building+Real+World+Projects+%F0%9F%9A%80)
 
+![GitHub](https://img.shields.io/badge/GitHub-Profile-080B18?style=for-the-badge&logo=github&logoColor=00E5FF) ![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-080B18?style=for-the-badge&logo=linkedin&logoColor=9B5CFF) ![Email](https://img.shields.io/badge/Gmail-Contact-080B18?style=for-the-badge&logo=gmail&logoColor=00E5FF)
 
----
+<img src="https://komarev.com/ghpvc/?username=bharathathithiya0608&label=PROFILE+VIEWS&color=9B5CFF&style=for-the-badge" />
 
-🚀 Technical Skills
+</div>
 
-Programming Languages
+💫 ABOUT ME
+python
+class BharathAthithiya:
 
-- Python
-- SQL
+    def __init__(self):
+        self.name = "Bharath Athithiya"
+        self.role = "Python Developer"
+        self.education = "B.E. Electronics & Communication"
+        self.college = "M.Kumarasamy College of Engineering"
+        self.graduation = 2028
 
-Python Libraries
+        self.interests = [
+            "Python Development",
+            "Data Analytics",
+            "Data Science",
+            "Machine Learning",
+            "SQL & Databases"
+        ]
 
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
+    def current_focus(self):
+        return "Learning, Building and Innovating 🚀"
 
-Data Analytics
+🎓 Electronics and Communication Engineering Student.
+🐍 Passionate about Python programming.
+📊 Exploring Data Analytics and Data Science.
+🗄️ Learning SQL and Database Management.
+🤖 Exploring Machine Learning fundamentals.
+🚀 Building practical projects and improving every day.
+🌱 Always learning and exploring new technologies.
+⚡ TECHNICAL SKILLS
+💻 Programming Languages
 
-- Data Cleaning
-- Data Manipulation
-- Data Visualization
-- Exploratory Data Analysis (EDA)
+<p align="left">
+<img src="https://skillicons.dev/icons?i=python,mysql&theme=dark"/>
+</p>
 
-Web Development
+📊 Python Libraries
 
-- Streamlit
+<p align="left">
+<img src="https://img.shields.io/badge/Pandas-00E5FF?style=for-the-badge&logo=pandas&logoColor=black"/>
+<img src="https://img.shields.io/badge/NumPy-9B5CFF?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-00E5FF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Seaborn-9B5CFF?style=for-the-badge"/>
+</p>
 
-Database
+📈 Data Analytics
+Data Cleaning
+Data Manipulation
+Data Visualization
+Exploratory Data Analysis (EDA)
+Statistical Analysis Fundamentals
+🌐 Web Development
 
-- SQLite
-- MySQL (Learning)
+<p align="left">
+<img src="https://img.shields.io/badge/Streamlit-00E5FF?style=for-the-badge&logo=streamlit&logoColor=black"/>
+</p>
 
----
+🗄️ Database
 
-📚 Currently Learning
-
-- Advanced Python Programming
-- SQL and MySQL
-- Machine Learning
-- Data Science Fundamentals
-- Database Management Systems
-- Statistics for Data Analytics
-- Data Structures and Algorithms
-
----
+<p align="left">
+<img src="https://skillicons.dev/icons?i=sqlite,mysql&theme=dark"/>
+</p>
 
 🛠️ Tools & Technologies
 
-- Git
-- GitHub
-- Visual Studio Code (VS Code)
-- Jupyter Notebook
-- Anaconda
-- Streamlit
-- SQLite
+<p align="left">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,anaconda&theme=dark"/>
+<img src="https://img.shields.io/badge/Jupyter-9B5CFF?style=for-the-badge&logo=jupyter&logoColor=white"/>
+</p>
 
----
+🚀 FEATURED PROJECTS
+🔹 01. SplitMate – Smart Expense Sharing System
 
-🎓 Education
+<p>
+<img src="https://img.shields.io/badge/Python-00E5FF?style=flat-square&logo=python&logoColor=black"/>
+<img src="https://img.shields.io/badge/Streamlit-9B5CFF?style=flat-square&logo=streamlit"/>
+<img src="https://img.shields.io/badge/SQLite-00E5FF?style=flat-square&logo=sqlite&logoColor=black"/>
+<img src="https://img.shields.io/badge/Pandas-9B5CFF?style=flat-square&logo=pandas"/>
+</p>
 
+A smart web application for managing and splitting group expenses.
 
-- Degree-Bachelor of Engineering (B.E.)
-- Department-Electronics and Communication Engineering (ECE)
-- College-M.Kumarasamy College of Engineering
-- Graduation Year-2028
+Key Features:
 
----
+Add and manage group members.
+Record shared expenses.
+Track individual contributions.
+Calculate expense balances.
+Store data using an SQLite database.
+Interactive expense management dashboard.
 
-📌 My Projects
-
-1. SplitMate – Smart Expense Sharing System
-
-Technologies: Python · Streamlit · SQLite · Pandas
-
-A web-based expense-sharing application designed to simplify group expense management.
-
-Key Features
-
-- Add and manage group members.
-- Record shared expenses.
-- Track individual contributions.
-- Calculate expense balances.
-- Store information using an SQLite database.
-- Interactive dashboard for expense management.
+<kbd>🚧 UNDER DEVELOPMENT</kbd>
 
 Project Goal: To develop a practical application using Python programming, database management, and web application development.
 
-Status: Under Development 🚧
+🔹 02. Data Analytics Projects
 
-2. Data Analytics Projects
+<p>
+<img src="https://img.shields.io/badge/Python-00E5FF?style=flat-square&logo=python"/>
+<img src="https://img.shields.io/badge/Pandas-9B5CFF?style=flat-square&logo=pandas"/>
+<img src="https://img.shields.io/badge/NumPy-00E5FF?style=flat-square&logo=numpy"/>
+<img src="https://img.shields.io/badge/Matplotlib-9B5CFF?style=flat-square"/>
+</p>
 
-Technologies: Python · Pandas · NumPy · Matplotlib
+Areas of Practice:
 
-- Data cleaning and preprocessing.
-- Exploratory Data Analysis.
-- Data manipulation.
-- Statistical analysis fundamentals.
-- Data visualization.
+Data cleaning and preprocessing.
+Exploratory Data Analysis (EDA).
+Data manipulation using Pandas.
+Statistical analysis fundamentals.
+Data visualization.
 
 🚀 More projects coming soon!
 
----
+📚 CURRENTLY LEARNING
+Technology	Learning Focus
+🐍 Python	Advanced Python Programming
+🗄️ SQL	SQL and MySQL
+🤖 Machine Learning	ML Fundamentals
+📊 Data Science	Data Science Fundamentals
+📈 Statistics	Statistics for Data Analytics
+🧠 DSA	Data Structures and Algorithms
+💾 DBMS	Database Management Systems
+🎓 EDUCATION
+Details	Information
+Degree	Bachelor of Engineering (B.E.)
+Department	Electronics and Communication Engineering
+College	M.Kumarasamy College of Engineering
+Graduation Year	2028
+📊 GITHUB STATISTICS
 
-🎯 Career Goals
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=bharathathithiya0608&show_icons=true&theme=tokyonight&bg_color=050816&title_color=00E5FF&icon_color=9B5CFF&text_color=FFFFFF&border_color=9B5CFF"/>
+
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=bharathathithiya0608&theme=tokyonight&background=050816&ring=00E5FF&fire=9B5CFF&currStreakLabel=00E5FF&sideLabels=FFFFFF&border=9B5CFF"/>
+
+<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bharathathithiya0608&layout=compact&theme=tokyonight&bg_color=050816&title_color=00E5FF&text_color=FFFFFF&border_color=9B5CFF"/>
+
+</div>
+
+🐍 CONTRIBUTION SNAKE
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/bharathathithiya0608/bharathathithiya0608/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake"/>
+
+</div>
+
+🎯 CAREER GOALS
 
 My goal is to become a skilled technology professional by continuously learning, building real-world projects, and improving my technical and analytical abilities.
 
-Areas of Interest
+Areas of Interest:
 
-- Python Development
-- Data Analytics
-- Data Science
-- Machine Learning
-- Database Management
-- Software Development
+Python Development
+Data Analytics
+Data Science
+Machine Learning
+Database Management
+Software Development
+text
+LEARN     → Master new technologies
+BUILD     → Create practical applications
+ANALYZE   → Discover insights from data
+INNOVATE  → Solve real-world problems
+GROW      → Become a skilled professional
 
+📫 CONNECT WITH ME
 
+<div align="center">
 
----
+<a href="https://github.com/bharathathithiya0608">
+<img src="https://img.shields.io/badge/GitHub-Profile-00E5FF?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
 
-📫 Connect With Me
+<a href="https://www.linkedin.com/in/bharathathithiya-saravanan-0ba059378">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-9B5CFF?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
-- GitHub:https://github.com/bharathathithiya0608
-- LinkedIn:https://www.linkedin.com/in/bharathathithiya-saravanan-0ba059378
-- Email: bharathathithiya31@gmail.com
+<a href="mailto:bharathathithiya31@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact-00E5FF?style=for-the-badge&logo=gmail&logoColor=black"/>
+</a>
 
----
+<br/><br/>
 
-<div align="center">⭐ Thanks for visiting my GitHub profile!
+⚡ LEARN. BUILD. ANALYZE. INNOVATE. REPEAT. ⚡
 
-"Learn. Build. Analyze. Innovate. Repeat." 🚀
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,50:6C2BD9,100:050816&height=120&section=footer" width="100%"/>
+
+⭐ THANKS FOR VISITING MY GITHUB PROFILE!
+
+</div>
