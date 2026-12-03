@@ -6,7 +6,7 @@ div align="center">
 
 
 
-<div align="center">  <img src="https://github.com/bharathathithiya0608.png" width="160" alt="Bharath Athithiya Profile Photo" />  <h1>Hi, I'm Bharath Athithiya 👋</h1>  <h3>Python Developer | Aspiring Data Analyst</h3>  <p>
+<div align="center">  <img src="https://github.com/bharathathithiya0608.png" width="160" alt="Bharath Athithiya Profile Photo" />  <h1>Hi, I'm Bharath Athithiya 👋</h1>
     🎓 B.E. Electronics and Communication Engineering Student<br/>
     💻 Interested in Python, Data Science and Data Analytics
   </p>  <a href="https://github.com/bharathathithiya0608">
