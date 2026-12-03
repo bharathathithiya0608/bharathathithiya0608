@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:6C2BD9,100:00E5FF&height=220&section=header&text=BHARATH%20ATHITHIYA&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=PYTHON%20DEVELOPER%20%7C%20ASPIRING%20DATA%20ANALYST&descSize=15&descAlignY=58&animation=fadeIn" width="100%"/>
 
-<img src="https://github.com/bharathathithiya0608.png" width="155" alt="Bharath Athithiya"/>
+<img src="https://github.com/bharathathithiya0608.png" width="155" alt="Bharath Athithiya"
 
 ⚡ BHARATH ATHITHIYA ⚡
 PYTHON DEVELOPER | ASPIRING DATA ANALYST
