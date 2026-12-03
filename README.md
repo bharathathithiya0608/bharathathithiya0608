@@ -1,18 +1,3 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?
-
-<img src="https://github.com/bharathathithiya0608.png" width="155" alt="Bharath Athithiya"
-
-⚡ BHARATH ATHITHIYA ⚡
-PYTHON DEVELOPER | ASPIRING DATA ANALYST
-
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=600&lines=Python+Developer+%F0%9F%90%8D;Aspiring+Data+Analyst+%F0%9F%93%8A;Exploring+Data+Science+%F0%9F%A4%96;Building+Real+World+Projects+%F0%9F%9A%80)
-
-![GitHub](https://img.shields.io/badge/GitHub-Profile-080B18?style=for-the-badge&logo=github&logoColor=00E5FF) ![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-080B18?style=for-the-badge&logo=linkedin&logoColor=9B5CFF) ![Email](https://img.shields.io/badge/Gmail-Contact-080B18?style=for-the-badge&logo=gmail&logoColor=00E5FF)
-
-<img src="https://komarev.com/ghpvc/?username=bharathathithiya0608&label=PROFILE+VIEWS&color=9B5CFF&style=for-the-badge" />
-
 <div align="center">  <img src="https://github.com/bharathathithiya0608.png" width="160" alt="Bharath Athithiya Profile Photo" />  <h1>Hi, I'm Bharath Athithiya 👋</h1>  <h3>Python Developer | Aspiring Data Analyst</h3>  <p>
     🎓 B.E. Electronics and Communication Engineering Student<br/>
     💻 Interested in Python, Data Science and Data Analytics
