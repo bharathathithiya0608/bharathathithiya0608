@@ -1,3 +1,11 @@
+div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:6C2BD9,100:00E5FF&height=220&section=header&text=BHARATH%20ATHITHIYA&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=PYTHON%20DEVELOPER%20%7C%20ASPIRING%20DATA%20ANALYST&descSize=15&descAlignY=58&animation=fadeIn" width="100%"/>
+
+<img src="https://github.com/bharathathithiya0608.png" width="155" alt="Bharath Athithiya"/>
+
+
+
 <div align="center">  <img src="https://github.com/bharathathithiya0608.png" width="160" alt="Bharath Athithiya Profile Photo" />  <h1>Hi, I'm Bharath Athithiya 👋</h1>  <h3>Python Developer | Aspiring Data Analyst</h3>  <p>
     🎓 B.E. Electronics and Communication Engineering Student<br/>
     💻 Interested in Python, Data Science and Data Analytics
